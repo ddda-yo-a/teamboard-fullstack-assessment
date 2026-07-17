@@ -1,5 +1,12 @@
 # TeamBoard
 
+## Live Links
+
+- Live application: https://teamboard-app-three.vercel.app/login
+- Backend API: https://teamboard-api-wwg8.onrender.com/api
+- Swagger documentation: https://teamboard-api-wwg8.onrender.com/api/docs
+- Source code: https://github.com/calebcobodeh/teamboard-fullstack-assessment
+
 TeamBoard is a lightweight project and task management platform built as a full-stack TypeScript interview assessment. It demonstrates registration, login, JWT authentication, protected backend endpoints, protected frontend routes, owner-scoped project/task CRUD, MongoDB persistence, Swagger documentation, Docker Compose for local MongoDB, a Postman collection, and focused automated tests.
 
 ## Key Features
